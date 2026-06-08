@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Pulse — билеты</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="tickets">
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Neon<span>Pulse</span></a>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="lineup.html">Артисты</a>
+      <a class="active" href="tickets.html">Билеты</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-title reveal">
+      <p class="eyebrow">Tickets</p>
+      <h1>Выбери свой формат</h1>
+      <p class="lead">Кликни по билету мышью или переключай варианты стрелками ← →. Нажми <kbd>Enter</kbd>, чтобы выбрать.</p>
+    </section>
+
+    <section class="ticket-grid reveal" id="ticketGrid">
+      <article class="ticket-card selected" tabindex="0">
+        <h2>Day Pass</h2>
+        <p class="price">2900 ₽</p>
+        <p>Один день фестиваля и доступ к трем сценам.</p>
+      </article>
+      <article class="ticket-card" tabindex="0">
+        <h2>Full Pass</h2>
+        <p class="price">6900 ₽</p>
+        <p>Все дни фестиваля, ночные шоу и chill-зона.</p>
+      </article>
+      <article class="ticket-card" tabindex="0">
+        <h2>VIP Pass</h2>
+        <p class="price">11900 ₽</p>
+        <p>Отдельный вход, VIP-зона и встреча с артистами.</p>
+      </article>
+    </section>
+
+    <section class="order-box reveal">
+      <h2 id="chosenTicket">Выбран билет: Day Pass</h2>
+      <button class="btn pulse" id="buyButton">Оформить заявку</button>
+      <p id="orderMessage">После выбора билет подсветится неоновой рамкой.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Демо-страница для учебного проекта.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

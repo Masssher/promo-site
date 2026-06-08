@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Pulse — артисты</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lineup">
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Neon<span>Pulse</span></a>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a class="active" href="lineup.html">Артисты</a>
+      <a href="tickets.html">Билеты</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-title reveal">
+      <p class="eyebrow">Line-up</p>
+      <h1>Выбери настроение вечера</h1>
+      <p class="lead">Наведи мышь на карточку артиста. Клавишами <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd> можно подсветить сцену.</p>
+    </section>
+
+    <section class="filter-panel reveal">
+      <button class="stage-btn active" data-stage="all">Все</button>
+      <button class="stage-btn" data-stage="main">Main Stage</button>
+      <button class="stage-btn" data-stage="deep">Deep Stage</button>
+      <button class="stage-btn" data-stage="art">Art Stage</button>
+    </section>
+
+    <section class="artist-grid reveal" id="artistGrid">
+      <article class="artist-card" data-stage="main"><span>22:00</span><h2>Luna Drive</h2><p>Synthwave / Electro Pop</p></article>
+      <article class="artist-card" data-stage="deep"><span>23:30</span><h2>Echo Rain</h2><p>Deep House</p></article>
+      <article class="artist-card" data-stage="art"><span>00:20</span><h2>Pixel Garden</h2><p>Visual Live</p></article>
+      <article class="artist-card" data-stage="main"><span>01:10</span><h2>Nova Beat</h2><p>Techno</p></article>
+      <article class="artist-card" data-stage="deep"><span>02:00</span><h2>Midnight Tape</h2><p>Ambient / Downtempo</p></article>
+      <article class="artist-card" data-stage="art"><span>03:00</span><h2>Laser Bloom</h2><p>Light Performance</p></article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Нажми <kbd>R</kbd>, чтобы сбросить фильтр.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
